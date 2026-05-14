@@ -51,7 +51,7 @@ export default class YesterdayNotePlugin extends Plugin {
 			"calendar-minus",
 			"Open yesterday's daily note",
 			() => {
-				this.openYesterdayNote();
+				void this.openYesterdayNote();
 			}
 		);
 
@@ -59,7 +59,7 @@ export default class YesterdayNotePlugin extends Plugin {
 			id: "open-yesterday-note",
 			name: "Open yesterday's daily note",
 			callback: () => {
-				this.openYesterdayNote();
+				void this.openYesterdayNote();
 			},
 		});
 	}

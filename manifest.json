@@ -1,8 +1,8 @@
 {
 	"id": "yesterdays-note",
 	"name": "Yesterday's note",
-	"version": "1.1.0",
-	"minAppVersion": "0.15.0",
+	"version": "1.1.1",
+	"minAppVersion": "1.4.0",
 	"description": "Open yesterday's daily note.",
 	"author": "Trevor Tyler Lee",
 	"authorUrl": "https://trevortylerlee.com",
